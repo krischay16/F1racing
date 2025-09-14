@@ -1,25 +1,26 @@
 import React from 'react';
 import logo from './logo.svg';
 import './App.css';
-
+import Navbar  from './components/Navbar';
+import Nav2 from './components/Nav2';
+import Playernews from './components/Playernews';
+import Stories from './components/Stories'
+import LatestNews from './components/LatestNews';
+import Drivers from './components/Drivers'
+import Table from './components/Table';
+import Footer from './components/Footer';
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <div>
+      <Navbar/>
+      <Nav2/>
+      <Playernews/>
+      <Stories/>
+      <LatestNews/>
+      <Drivers/>
+      <Table/>
+      <Footer/>
+    </div> 
   );
 }
 
