@@ -1,7 +1,7 @@
 {
   "name": "f1car",
   "version": "0.1.0",
-  "homepage": "https://github.com/krischay16/F1racing",
+  "homepage": "https://krischay16.github.io/F1racing",
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
@@ -18,6 +18,11 @@
     "typescript": "^4.9.5",
     "web-vitals": "^2.1.4"
   },
+  "devDependencies": {
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "gh-pages": "^6.3.0"
+  },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
@@ -26,27 +31,22 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build"
   },
-"eslintConfig": {
-  "extends": [
-    "react-app",
-    "react-app/jest"
-  ]
-},
-"browserslist": {
-  "production": [
-    ">0.2%",
-    "not dead",
-    "not op_mini all"
-  ],
-  "development": [
-    "last 1 chrome version",
-    "last 1 firefox version",
-    "last 1 safari version"
-  ]
-},
-"devDependencies": {
-  "@types/react": "^19.1.13",
-  "@types/react-dom": "^19.1.9",
-  "gh-pages": "^6.3.0"
-}
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
 }
