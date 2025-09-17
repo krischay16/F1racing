@@ -1,5 +1,6 @@
 import React from 'react'
 import app from '../assets/icon1.svg'
+import { Link } from 'react-router-dom'
 
 const footer = () => {
   return (
@@ -15,7 +16,7 @@ const footer = () => {
       <p>Teams</p>
       <p>Fantasy&Gaming</p>
       <p>Cookie Preferences</p>
-      <p>More</p>
+      <Link to={"/contact"}>Contact Us</Link>
     </div>
     <div>
         <span>

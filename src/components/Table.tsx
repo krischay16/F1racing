@@ -2,7 +2,7 @@ import React from 'react'
 
 const Table = () => {
   return (
-    <div className="container bg-white mt-5 " style={{ height: '52vh' }}>
+    <div className="container bg-white mt-5 overflow-hidden" style={{ height: '52vh' }}>
       <header style={{fontSize:40,fontWeight:500}}>2025  SEASON</header>
         <table className="table small">
   <thead>

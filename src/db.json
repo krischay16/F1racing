@@ -1,0 +1,39 @@
+{
+  "Customers": [
+    {
+      "id": "1",
+      "userName": "Karthik",
+      "phoneNumber": 9876543210,
+      "email": "karthik@gmail.com",
+      "noOfTickets": 3
+    },
+    {
+      "id": "09cd",
+      "userName": "Krishna",
+      "phoneNumber": 3,
+      "email": "ksgkrishna1610@gmail.com",
+      "noOfTickets": 4
+    },
+    {
+      "id": "0d59",
+      "userName": "Pavan",
+      "phoneNumber": 1417376,
+      "email": "pavan@gmail.com",
+      "noOfTickets": 4
+    },
+    {
+      "id": "5e8d",
+      "userName": "Tanishq",
+      "phoneNumber": 1417425,
+      "email": "Tanishq@gmail.com",
+      "noOfTickets": 1
+    },
+    {
+      "id": "bb46",
+      "userName": "Rithvik",
+      "phoneNumber": 1417325,
+      "email": "rithvik@gmail.com",
+      "noOfTickets": 2
+    }
+  ]
+}

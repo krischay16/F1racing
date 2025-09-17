@@ -1,25 +1,22 @@
 import React from 'react';
-import logo from './logo.svg';
+// import logo from './logo.svg';
 import './App.css';
 import Navbar  from './components/Navbar';
-import Nav2 from './components/Nav2';
-import Playernews from './components/Playernews';
-import Stories from './components/Stories'
-import LatestNews from './components/LatestNews';
-import Drivers from './components/Drivers'
-import Table from './components/Table';
-import Footer from './components/Footer';
+import Home from './components/Home';
+import ContactUs from './components/ContactUs';
+
+import { BrowserRouter as Router,Route,Routes} from 'react-router-dom';
+
 function App() {
   return (
-    <div>
-      <Navbar/>
-      <Nav2/>
-      <Playernews/>
-      <Stories/>
-      <LatestNews/>
-      <Drivers/>
-      <Table/>
-      <Footer/>
+    <div>     
+      <Router>
+              <Navbar/>
+      <Routes>
+        <Route path="/" element={<Home/>} />
+        <Route path="/contact" element={<ContactUs/>} />
+      </Routes>
+      </Router>
     </div> 
   );
 }

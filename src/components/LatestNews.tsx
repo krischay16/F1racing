@@ -27,7 +27,7 @@ const LatestNews = () => {
         style={{ width: 'auto', height: '300px', overflowY: 'scroll' }}
       >
         {newsArray.map((ele) => (
-          <div className="col-md-6 mb-3">
+          <div key={ele.headline} className="col-md-6 mb-3">
           <div key={ele.headline} className="d-flex align-items-center gap-3 rounded" style={{backgroundColor:"#f7f4f1"}}>
             <img height={100} src={ele.img} className="rounded effect" alt="news" />
             <p style={{ fontSize: 15, margin: 0 }}>{ele.headline}</p>
@@ -38,6 +38,5 @@ const LatestNews = () => {
     </div>
   );
 };
-
 
 export default LatestNews
