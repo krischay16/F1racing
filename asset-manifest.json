@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/F1racing/static/css/main.b3eb6d27.css",
-    "main.js": "/F1racing/static/js/main.3ad001ae.js",
+    "main.css": "/F1racing/static/css/main.4439e2ba.css",
+    "main.js": "/F1racing/static/js/main.8445b8a2.js",
     "static/js/453.8fe8edf1.chunk.js": "/F1racing/static/js/453.8fe8edf1.chunk.js",
     "static/media/player.png": "/F1racing/static/media/player.2af5333606a054f97346.png",
     "static/media/banner.avif": "/F1racing/static/media/banner.6a4b73be7e388d14952d.avif",
@@ -26,12 +26,12 @@
     "static/media/img4.avif": "/F1racing/static/media/img4.c5abb0c0702dc8e29082.avif",
     "static/media/icon1.svg": "/F1racing/static/media/icon1.9b07d5e24985b85754a5b2cadffcfa55.svg",
     "index.html": "/F1racing/index.html",
-    "main.b3eb6d27.css.map": "/F1racing/static/css/main.b3eb6d27.css.map",
-    "main.3ad001ae.js.map": "/F1racing/static/js/main.3ad001ae.js.map",
+    "main.4439e2ba.css.map": "/F1racing/static/css/main.4439e2ba.css.map",
+    "main.8445b8a2.js.map": "/F1racing/static/js/main.8445b8a2.js.map",
     "453.8fe8edf1.chunk.js.map": "/F1racing/static/js/453.8fe8edf1.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.b3eb6d27.css",
-    "static/js/main.3ad001ae.js"
+    "static/css/main.4439e2ba.css",
+    "static/js/main.8445b8a2.js"
   ]
 }
